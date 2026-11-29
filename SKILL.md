@@ -381,6 +381,13 @@ in for a fix, arriving one line further down.
   only as a recorded accepted breach, with an owner and the real fix against
   it; it is never unblocked by shrinking the After to a workaround or by
   moving the finding to P1.
+- **A screen recording supplied.** Hover, focus, loading and error states
+  that appear in the recording are evidence for Component states and
+  Keyboard; cite each one by its timestamp, the way a screenshot is cited by
+  name. A state the recording never reaches stays N/V. Contrast sampled from
+  a compressed video frame is approximate: a pair that clears or misses its
+  threshold by a wide margin can be called, a pair close to it is N/V until a
+  still screenshot or the CSS confirms the value.
 - **Dark mode supplied.** Run contrast as two separate rows, one per theme,
   in the same table.
 - **Design tokens supplied.** Check artifact values against the token set

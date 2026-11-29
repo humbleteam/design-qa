@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.14.0] - 2026-11-29
+
+- `SKILL.md` edge case: a screen recording as input. States reached in the recording count as evidence, cited by timestamp; states it never reaches stay N/V; contrast from a compressed frame is called only when it clears or misses the threshold by a wide margin.
+
 ## [1.13.0] - 2026-11-24
 
 - `README.md` FAQ: new answer on running the gate against a Figma design before code exists. An exported frame is a screenshot input (Step 1), so it gets the static-state coverage Step 2 allows, states the image cannot show are reported as not verifiable with the frame or code that would finish them, and a description alone still does not run the gate.
