@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.15.0] - 2026-12-04
+
+- `references/qa-checklist.md` Contrast box: every pair is sampled from a still screenshot or read from the CSS. A pair sampled from a compressed video frame is ticked only when it clears or misses its threshold by a wide margin; a pair close to it stays unticked until a still or the CSS confirms the value. The manual checklist now carries the screen-recording rule `SKILL.md` gained in 1.14.0.
+
 ## [1.14.0] - 2026-11-29
 
 - `SKILL.md` edge case: a screen recording as input. States reached in the recording count as evidence, cited by timestamp; states it never reaches stay N/V; contrast from a compressed frame is called only when it clears or misses the threshold by a wide margin.

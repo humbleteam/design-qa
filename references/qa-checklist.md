@@ -29,6 +29,11 @@ ticket and check items off by hand.
 - [ ] Input borders and other non-text UI boundaries: 3:1 against adjacent
       colors
 - [ ] Focus indicators: 3:1 against the adjacent background
+- [ ] Every pair above was sampled from a still screenshot or read from the
+      CSS. A pair sampled from a compressed video frame is approximate: tick
+      it only when it clears or misses its threshold by a wide margin, and
+      leave a pair close to the threshold unticked until a still or the CSS
+      confirms the value
 
 ### Computing a contrast ratio by hand
 
