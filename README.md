@@ -308,6 +308,17 @@ not verifiable, with the frame or code that would finish it named. Export each
 state you want checked as its own frame. A written description of a screen is not
 enough to run the gate on.
 
+**Can I run it on a screen recording instead of screenshots?**
+Yes. A recording often shows what a set of stills cannot: hover, focus, loading
+and error states as someone actually moves through the screen. Each state the
+recording reaches counts as evidence for Component states and Keyboard, and the
+report cites it by timestamp, the way it cites a screenshot by name. A state the
+recording never reaches stays not verifiable, with the screenshot or code that
+would finish it named. Contrast is the one place a recording is weaker than a
+still: video compression shifts colors, so a pair is called only when it clears
+or misses its threshold by a wide margin, and a pair close to the line stays not
+verifiable until a still screenshot or the CSS gives the exact value.
+
 **What's the difference between this and a design review?**
 This skill checks pass/fail criteria against fixed standards. A design
 review judges subjective quality - hierarchy, polish, layout intent. Use

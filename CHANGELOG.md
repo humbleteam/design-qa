@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.16.0] - 2026-12-09
+
+- `README.md` FAQ: new answer on running the gate on a screen recording instead of screenshots. States the recording reaches are evidence for Component states and Keyboard, cited by timestamp; states it never reaches stay not verifiable; contrast from a compressed frame is called only far from its threshold, and a near-threshold pair waits for a still or the CSS. The README now carries the rule `SKILL.md` gained in 1.14.0 and the checklist in 1.15.0.
+
 ## [1.15.0] - 2026-12-04
 
 - `references/qa-checklist.md` Contrast box: every pair is sampled from a still screenshot or read from the CSS. A pair sampled from a compressed video frame is ticked only when it clears or misses its threshold by a wide margin; a pair close to it stays unticked until a still or the CSS confirms the value. The manual checklist now carries the screen-recording rule `SKILL.md` gained in 1.14.0.
