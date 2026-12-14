@@ -388,6 +388,18 @@ in for a fix, arriving one line further down.
   a compressed video frame is approximate: a pair that clears or misses its
   threshold by a wide margin can be called, a pair close to it is N/V until a
   still screenshot or the CSS confirms the value.
+- **A PR that changes several screens.** Run the gate once per screen: one
+  table, one fix list and one verdict line each, headed by the screen's name.
+  The six-category table describes one screen, and a single table over three
+  screens puts a PASS earned on one beside an N/V that belongs to another, with
+  no cell saying which screen it is about. Coverage stays per screen and is
+  never summed: two screens at 6/6 and one at 2/6 are not 14/18, they are one
+  screen nobody finished. Each screen's fix list keeps a line for every FAIL
+  in its own table; where the same cause fails on several screens, the line
+  says so ("same token as checkout, fix 2") so one change is not read as three.
+  Close with one line for the PR: blocked if any screen's verdict is FAIL,
+  naming those screens; otherwise each screen's verdict and coverage listed on
+  that line, never merged into one word.
 - **Dark mode supplied.** Run contrast as two separate rows, one per theme,
   in the same table.
 - **Design tokens supplied.** Check artifact values against the token set
