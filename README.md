@@ -319,6 +319,23 @@ still: video compression shifts colors, so a pair is called only when it clears
 or misses its threshold by a wide margin, and a pair close to the line stays not
 verifiable until a still screenshot or the CSS gives the exact value.
 
+**What if a PR changes several screens?**
+The gate runs once per screen, so the report carries one table, one fix list and one
+verdict line for each, headed by the screen's name. One table over three screens would put
+a PASS earned on one screen beside a not-verifiable cell from another, with nothing saying
+which screen either belongs to. Coverage stays per screen and is never added up: two
+screens at 6/6 and one at 2/6 are not 14/18, they are one screen nobody finished. A
+failure with the same cause on several screens keeps a fix line on each, and each line
+points at the shared fix, so one change is not read as three. The report closes with one
+line for the whole PR. If any screen's verdict is FAIL, that line says the PR is blocked
+and names those screens. Otherwise it lists each screen's verdict and coverage, never one
+word for all of them:
+
+```
+**PR verdict:** cart PASS WITH FOLLOW-UPS (6/6), checkout PASS (6/6), order
+confirmation PASS WITH GAPS (3/6).
+```
+
 **What's the difference between this and a design review?**
 This skill checks pass/fail criteria against fixed standards. A design
 review judges subjective quality - hierarchy, polish, layout intent. Use

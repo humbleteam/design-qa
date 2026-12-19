@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.18.0] - 2026-12-19
+
+- `README.md` FAQ: new answer on a PR that changes several screens. One table, fix list and verdict line per screen; coverage stays per screen and is never added up; a failure with the same cause on several screens keeps a fix line on each and points at the shared fix; one closing PR line, blocked and naming the screens if any is FAIL, otherwise each screen's verdict and coverage listed. The README now carries the rule `SKILL.md` gained in 1.17.0.
+
 ## [1.17.0] - 2026-12-14
 
 - `SKILL.md` edge case: a PR that changes several screens. The gate runs once per screen, with its own table, fix list and verdict line; coverage stays per screen and is never summed; a cause shared across screens keeps a fix line on each screen and names the shared fix; one closing PR line is blocked if any screen is FAIL and otherwise lists each screen's verdict and coverage rather than merging them into one word.
